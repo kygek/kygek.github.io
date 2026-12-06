@@ -1,3 +1,9 @@
+<style>
+.page-content h1:first-of-type {
+  display: none;
+}
+</style>
+
 ---
 title: Home
 ---
