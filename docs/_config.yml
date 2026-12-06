@@ -1,8 +1,10 @@
 title: The Kygek Foundation
 description: Improving lives, advancing societies, and educating people for God's glory!
+url: https://foundation.kygek.cc
 
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
 
 remote_theme: aksakalli/jekyll-doc-theme
 
