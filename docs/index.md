@@ -1,12 +1,11 @@
+---
+title: Home
+---
 <style>
 .page-content h1:first-of-type {
   display: none;
 }
 </style>
-
----
-title: Home
----
 
 ## **Welcome to the official website of The Kygek Foundation!**
 
