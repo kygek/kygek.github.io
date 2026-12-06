@@ -1,3 +1,7 @@
+---
+title: Home
+---
+
 ## **Welcome to the official website of The Kygek Foundation!**
 
 In this website, you will find information about our organization.
